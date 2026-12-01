@@ -375,10 +375,10 @@ Update otomatis setiap hari:
     </style>
 </head>
 <body>
-    <div class="term-container">Jakarta: 🌦️  +86°F
+    <div class="term-container">Jakarta: ✨  +81°F
     </div>
 </body>
 </html>
 ```
 
-_Last update: Mon Nov 30 09:13:07 UTC 2026_
+_Last update: Tue Dec  1 16:48:25 UTC 2026_
